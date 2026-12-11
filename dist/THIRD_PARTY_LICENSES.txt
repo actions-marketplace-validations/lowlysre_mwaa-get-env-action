@@ -216,7 +216,7 @@ Apache License
 
 The following npm package may be included in this product:
 
- - @aws-sdk/core@3.981.0
+ - @aws-sdk/core@3.981.2
 
 This package contains the following license:
 
@@ -426,10 +426,10 @@ Apache License
 
 The following npm packages may be included in this product:
 
- - @aws-sdk/credential-provider-env@3.972.84
- - @aws-sdk/credential-provider-ini@3.973.30
- - @aws-sdk/credential-provider-node@3.972.97
- - @aws-sdk/token-providers@3.1166.0
+ - @aws-sdk/credential-provider-env@3.972.86
+ - @aws-sdk/credential-provider-ini@3.973.33
+ - @aws-sdk/credential-provider-node@3.972.100
+ - @aws-sdk/token-providers@3.1177.0
  - @aws-sdk/types@3.975.1
  - @aws-sdk/xml-builder@3.972.43
  - @smithy/credential-provider-imds@4.5.2
@@ -645,7 +645,7 @@ Apache License
 
 The following npm package may be included in this product:
 
- - @aws-sdk/client-mwaa@3.1172.0
+ - @aws-sdk/client-mwaa@3.1184.0
 
 This package contains the following license:
 
@@ -855,11 +855,11 @@ Apache License
 
 The following npm packages may be included in this product:
 
- - @aws-sdk/credential-provider-process@3.972.84
- - @aws-sdk/credential-provider-sso@3.973.28
- - @aws-sdk/credential-provider-web-identity@3.972.90
+ - @aws-sdk/credential-provider-process@3.972.86
+ - @aws-sdk/credential-provider-sso@3.973.30
+ - @aws-sdk/credential-provider-web-identity@3.972.92
  - @aws-sdk/signature-v4-multi-region@3.996.52
- - @smithy/core@3.40.0
+ - @smithy/core@3.41.1
  - @smithy/types@4.20.0
 
 These packages each contain the following license:
@@ -1091,7 +1091,7 @@ PERFORMANCE OF THIS SOFTWARE.
 
 The following npm package may be included in this product:
 
- - bowser@2.15.0
+ - bowser@2.15.1
 
 This package contains the following license:
 
